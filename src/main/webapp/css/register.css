@@ -1,0 +1,213 @@
+/* ========== REGISTER PAGE (COMPACT + PROFESSIONAL) ========== */
+
+.register-page {
+    min-height: 100vh;
+    padding: 100px 16px 40px; /* space for navbar */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card */
+.register-card {
+    max-width: 560px;
+    width: 100%;
+    border-radius: 18px;
+    padding: 26px 24px;
+}
+
+/* Brand */
+.register-brand {
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.register-logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    box-shadow: 0 10px 24px rgba(34, 197, 94, 0.3);
+}
+
+.register-logo i {
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.register-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 3px;
+}
+
+.register-subtitle {
+    color: var(--gray-500);
+    font-size: 0.9rem;
+}
+
+/* Role selector */
+.role-selector {
+    display: flex;
+    gap: 10px;
+    margin: 12px 0 16px;
+}
+
+.role-pill {
+    flex: 1;
+    border-radius: 999px;
+    padding: 9px 12px;
+    border: 1.5px solid var(--gray-200);
+    background: rgba(255,255,255,0.95);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.86rem;
+    color: var(--gray-600);
+    transition: all 0.2s ease;
+}
+
+.role-pill i {
+    font-size: 1.05rem;
+}
+
+.role-pill.active {
+    border-color: var(--primary);
+    background: rgba(34, 197, 94, 0.10);
+    color: var(--primary-dark);
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+/* Inputs */
+.form-label-custom {
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+}
+
+.form-control-custom {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid var(--gray-200);
+    border-radius: 10px;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.95);
+    transition: all 0.2s ease;
+    color: var(--dark);
+}
+
+.form-control-custom::placeholder {
+    color: var(--gray-400);
+    font-size: 0.85rem;
+}
+
+.form-control-custom:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(34,197,94,0.15);
+}
+
+.register-card textarea.form-control-custom {
+    resize: vertical;
+    min-height: 58px;
+}
+
+/* Location button */
+.btn-location {
+    font-size: 0.82rem;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--gray-200);
+    background: rgba(255,255,255,0.95);
+    color: var(--gray-600);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-location i {
+    color: var(--primary);
+}
+
+.btn-location:hover {
+    border-color: var(--primary);
+    background: rgba(34,197,94,0.08);
+}
+
+/* Submit button */
+.btn-register {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    border: none;
+    color: #fff;
+    padding: 11px 0;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 8px 28px rgba(34,197,94,0.35);
+    transition: all 0.2s ease;
+}
+
+.btn-register:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 32px rgba(34,197,94,0.45);
+    color: #fff;
+}
+
+.btn-register:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+/* Spinner */
+.spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255,255,255,0.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Bottom links */
+.register-bottom {
+    font-size: 0.85rem;
+    color: var(--gray-500);
+}
+
+.register-bottom a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-bottom a:hover {
+    color: var(--primary-dark);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .register-card {
+        padding: 22px 18px;
+        border-radius: 16px;
+    }
+    .register-title {
+        font-size: 1.3rem;
+    }
+}
